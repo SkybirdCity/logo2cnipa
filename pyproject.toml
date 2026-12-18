@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logo2cnipa"
+version = "0.1.0"
+description = "Convert any color logo into CNIPA-ready 300 DPI B&W trademark specimens (<200KB), copyright color samples, and pure-Python cubic Bezier SVGs."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Skybird City", email = "mc@skybirdcity.com" }]
+keywords = ["trademark", "cnipa", "logo", "svg", "vectorize", "pillow", "copyright", "agent-skill"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+]
+dependencies = ["Pillow>=10.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/SkybirdCity/logo2cnipa"
+Repository = "https://github.com/SkybirdCity/logo2cnipa"
+Issues = "https://github.com/SkybirdCity/logo2cnipa/issues"
+
+[project.scripts]
+logo2cnipa = "logo2cnipa.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["logo2cnipa*"]
